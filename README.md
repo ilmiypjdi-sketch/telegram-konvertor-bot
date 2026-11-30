@@ -74,6 +74,12 @@ Bu rejimda (polling) port ochish yoki domen kerak emas. Loglar: `sudo docker log
 
 > Bir botni bir vaqtda faqat bitta joyda ishlating. Kompyuterdagi `python bot.py` ni o'chirib qo'ying, aks holda ular bir-biriga xalaqit beradi.
 
+## Bot logotipi
+
+`assets/logo.png` (1024x1024) — botning profil rasmi. `assets/logo_imzo.png` — pastida "Matmurodov Akbarjon" yozuvi bor varianti.
+
+O'rnatish: BotFather'da `/setuserpic` → botingizni tanlang → rasmni **fayl emas, rasm (photo)** sifatida yuboring.
+
 ## Fayllar
 
 - `bot.py` — Telegram bot (aiogram 3)
@@ -85,3 +91,5 @@ Bu rejimda (polling) port ochish yoki domen kerak emas. Loglar: `sudo docker log
 - PDF → Word skanerlangan (rasm ko'rinishidagi) PDFlarda matnni ajratmaydi, chunki bunga OCR kerak. Oddiy matnli PDFlarda yaxshi ishlaydi.
 - Parol bilan himoyalangan PDFlar qo'llab-quvvatlanmaydi.
 - 50 sahifadan katta PDF ni JPG ga aylantirish cheklangan (`converters.py` dagi `max_pages`).
+
+Tuzuvchi: Matmurodov Akbarjon
