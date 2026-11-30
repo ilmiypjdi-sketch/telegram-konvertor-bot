@@ -62,7 +62,14 @@ WELCOME = (
     "🖼 <b>JPG/PNG → PDF</b> — rasm(lar) yuboring, keyin «PDF yaratish» tugmasini bosing\n"
     "📝 <b>Word → PDF</b> — .docx yoki .doc fayl yuboring\n"
     "📄 <b>PDF → JPG yoki Word</b> — PDF yuboring va formatni tanlang\n\n"
-    f"Fayl hajmi {MAX_FILE_MB} MB dan oshmasligi kerak."
+    f"Fayl hajmi {MAX_FILE_MB} MB dan oshmasligi kerak.\n\n"
+    "👨‍💻 Tuzuvchi: <b>Matmurodov Akbarjon</b>"
+)
+
+ABOUT = (
+    "🤖 <b>Fayl konvertor bot</b>\n"
+    "JPG/PNG, Word va PDF fayllarni bir-biriga o'giradi.\n\n"
+    "👨‍💻 Tuzuvchi: <b>Matmurodov Akbarjon</b>"
 )
 
 
@@ -86,6 +93,11 @@ def too_big(size: int | None) -> bool:
 @dp.message(Command("help"))
 async def cmd_start(message: Message):
     await message.answer(WELCOME)
+
+
+@dp.message(Command("about"))
+async def cmd_about(message: Message):
+    await message.answer(ABOUT)
 
 
 @dp.message(Command("clear"))
