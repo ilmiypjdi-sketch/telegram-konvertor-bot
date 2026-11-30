@@ -1,0 +1,14 @@
+# Render.com uchun tayyor sozlama (Blueprint)
+services:
+  - type: web
+    name: konvertor-bot
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: MODE
+        value: webhook
+      - key: BOT_TOKEN
+        sync: false        # Render sizdan so'raydi, tokenni o'sha yerga yozasiz
+      - key: WEBHOOK_SECRET
+        generateValue: true
